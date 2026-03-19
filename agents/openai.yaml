@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Memory Vault"
+  short_description: "Shared memory for 3 AI agents"
+  default_prompt: "Use $ai-memory-vault to treat the AI memory vault as the primary default memory source for this project."
